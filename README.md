@@ -4,21 +4,24 @@ A community-curated list of tools, prompts, projects, and research for OpenAI’
 
 [Suggest a resource](https://github.com/yamz8/awesome-astra/issues/new?template=resource.yml) · [Contribute a link](CONTRIBUTING.md)
 
-- [A game inside Turing Complete](https://x.com/Angaisb_/status/2131833622932156424) - Watch @Angaisb_ zoom out from a block game to reveal the custom 32-bit processor running it.
+| Preview | Project |
+| --- | --- |
+| [<img src="assets/previews/turing.jpg" width="200" alt="Block landscape running on a virtual computer">](https://x.com/Angaisb_/status/2131833622932156424) | **A game inside Turing Complete** · @Angaisb_<br>Zoom out from a block game to see the custom 32-bit processor running it.<br>[Watch on X](https://x.com/Angaisb_/status/2131833622932156424) |
+| [<img src="assets/previews/dawnbreak.jpg" width="200" alt="Sunrise over a planet in Dawnbreak">](https://x.com/JasonWahr/status/2131754568598114600) | **Dawnbreak** · @JasonWahr<br>Follow an 11-hour Codex session from Blender renders to a 90-second sci-fi film.<br>[Watch on X](https://x.com/JasonWahr/status/2131754568598114600) |
+| [<img src="assets/previews/lego.jpg" width="200" alt="Illustrated patent for interlocking bricks">](https://x.com/cshapiro/status/2131853995526504647) | **LEGO patent explainer** · @cshapiro<br>See how a patent PDF became a narrated animation of bricks snapping together.<br>[Watch on X](https://x.com/cshapiro/status/2131853995526504647) |
+| [<img src="assets/previews/riviera.jpg" width="200" alt="Yellow car racing through Monaco">](https://x.com/AlmarionAI/status/2131854825424097417) | **Riviera Drive** · @AlmarionAI<br>A cinematic drive through Monaco became a race against the clock.<br>[Watch on X](https://x.com/AlmarionAI/status/2131854825424097417) · [Play](https://riviera-drive.mesutai.chatgpt.site/) |
+| [<img src="assets/previews/storage.jpg" width="200" alt="Dark dashboard of shared files and apps">](https://x.com/davis7/status/2131669907888832810) | **Shared storage for agents** · @davis7<br>See how agents on different machines share files and web apps through a searchable home server.<br>[Watch on X](https://x.com/davis7/status/2131669907888832810) |
+| [<img src="assets/previews/quartet.jpg" width="200" alt="Original score and transcription side by side">](https://x.com/aug5thmusic/status/2131838663755801084) | **String quartet transcription** · @aug5thmusic<br>Compare a Mendelssohn score with the notes Astra transcribed from a recording.<br>[Watch on X](https://x.com/aug5thmusic/status/2131838663755801084) |
+| [<img src="assets/previews/truflake.jpg" width="200" alt="Mount Mackenzie terrain before and after the upgrade">](https://x.com/jmwind/status/2131812335635386509) | **TruFlake ski map** · @jmwind<br>See the prompt behind a ski map upgrade, then explore Mount Mackenzie in 3D.<br>[Watch on X](https://x.com/jmwind/status/2131812335635386509) · [Explore the map](https://truflake.com/#terrain) |
+| [<img src="assets/previews/surf.jpg" width="200" alt="Surfer riding a striped board past rocky islands">](https://x.com/aunicall_ward/status/2131701381224653288) | **Wave Rush** · @aunicall_ward<br>Watch a run in this 3D surfing game or try it in your browser.<br>[Watch on X](https://x.com/aunicall_ward/status/2131701381224653288) · [Play](https://naphop.online/play/surf) |
+
 - [Astra 63 Showcase](https://github.com/nayuengin/astra63-showcase) - Explore the source for eight browser experiments, including a WebGL particle field and a clock that draws generative art.
 - [Bug Hunt Bench](https://github.com/phuryn/bug-hunt-bench) - Compare how many known bugs Astra finds across repeated runs and what each run costs.
 - [Clocktower](https://github.com/dwarkeshsp/clocktower) - See how Astra fares on both sides of a social deduction game, finding a bluff or keeping one going.
-- [Dawnbreak](https://x.com/JasonWahr/status/2131754568598114600) - @JasonWahr breaks down an 11-hour Codex session that produced a 90-second sci-fi film with Blender.
 - [Debugging a 400 ms glitch](https://flaviocopes.com/gpt-6-3-astra/) - Flavio Copes tests whether Astra can spot a UI bug when the key clue is the timing of a sound.
-- [LEGO patent explainer](https://x.com/cshapiro/status/2131853995526504647) - @cshapiro turned a LEGO brick patent PDF into a narrated animation of how the pieces fit together.
 - [Nagi Bench](https://github.com/nagi-studio/nagi-bench) - Judge two working demos from the same prompt before looking up which model made each one.
 - [Pelecanus](https://github.com/niaonao/pelecanus) - Compare Astra’s Max and Ultra attempts at animating a pelican riding a bicycle in Three.js.
-- [Riviera Drive](https://x.com/AlmarionAI/status/2131854825424097417) - @AlmarionAI turned a cinematic drive through Monaco into a [timed browser race](https://riviera-drive.mesutai.chatgpt.site/).
-- [Shared storage for agents](https://x.com/davis7/status/2131669907888832810) - @davis7 used Astra to refine a searchable home server where agents on different machines share files and web apps.
 - [Short story benchmark](https://github.com/lechmazur/writing) - Read stories written to the same brief and see how model judges rate them when the reading order flips.
-- [String quartet transcription](https://x.com/aug5thmusic/status/2131838663755801084) - @aug5thmusic asked Astra to transcribe a recording of a movement from Mendelssohn’s sixth string quartet and assess its own accuracy.
-- [TruFlake ski map](https://x.com/jmwind/status/2131812335635386509) - @jmwind shares the prompt behind an upgrade to the [interactive 3D map of Mount Mackenzie](https://truflake.com/#terrain).
-- [Wave Rush](https://x.com/aunicall_ward/status/2131701381224653288) - Try the [3D surfing game](https://naphop.online/play/surf) that @aunicall_ward built with Astra.
 - [Word grouping benchmark](https://github.com/lechmazur/nyt-connections) - Compare Astra’s results on the latest 100 NYT Connections puzzles with its performance across the full archive.
 
 ## Official
