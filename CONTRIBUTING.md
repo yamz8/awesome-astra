@@ -9,7 +9,7 @@ Choose a resource that explicitly supports, uses, or evaluates GPT-6.3 Astra. Li
 ## Adding a link
 
 1. Check the list for the same resource under another name or URL.
-2. Choose the single most relevant section and sort by title within it.
+2. Add community links above **Official**, without a heading. Put OpenAI publications under **Official**. Sort each list by title.
 3. Follow this format and describe what someone can do or learn.
 
    ```markdown
