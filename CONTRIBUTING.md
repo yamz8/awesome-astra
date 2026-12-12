@@ -10,7 +10,7 @@ Choose a resource that explicitly supports, uses, or evaluates GPT-6.3 Astra. Li
 
 1. Check the list for the same resource under another name or URL.
 2. Add community links above **Official**, without a heading. Put OpenAI publications under **Official**. Sort each list by title.
-3. For a project with a video, follow an existing table row. Link the preview to the original post, credit the creator, and include a short description and any working demo link. Use a small preview you can share in `assets/previews/` (400 × 224 pixels), with descriptive alt text and a display width of 200 pixels.
+3. For a project with a video, follow an existing table row. Link the preview to the original post, link the creator’s handle to their profile, and include a short description and any working demo link. Use a small preview you can share in `assets/previews/` (400 × 224 pixels), with descriptive alt text and a display width of 200 pixels.
 
    For other resources, use the bullet list below the table. Follow this format and describe what someone can do or learn.
 
