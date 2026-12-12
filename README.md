@@ -4,7 +4,7 @@ A curated collection of things people build with **GPT-6.3 Astra**.
 
 Explore games, films, tools, and experiments from the community, along with prompts and guides for your own projects.
 
-✨ Built something with Astra? [Share it here](https://github.com/yamz8/awesome-astra/issues/new?template=resource.yml) · [Contribute a link](CONTRIBUTING.md)
+Built or found a cool Astra project? Feel free to [DM me on X](https://x.com/yamzeight), [open an issue](https://github.com/yamz8/awesome-astra/issues/new?template=resource.yml), or [submit a pull request](CONTRIBUTING.md).
 
 | Preview | Project |
 | --- | --- |
