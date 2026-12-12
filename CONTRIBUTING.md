@@ -1,0 +1,20 @@
+# Contributing to Awesome Astra
+
+[Suggest a resource](https://github.com/yamz8/awesome-astra/issues/new?template=resource.yml) or open a pull request editing [README.md](README.md).
+
+## What belongs here
+
+Choose a resource that explicitly supports, uses, or evaluates GPT-6.3 Astra. Link to the original project, guide, or study. If you made it, mention that in your submission.
+
+## Adding a link
+
+1. Check the list for the same resource under another name or URL.
+2. Choose the single most relevant section and sort by title within it.
+3. Follow this format and describe what someone can do or learn.
+
+   ```markdown
+   - [Resource name](https://example.com/) - One sentence describing the resource.
+   ```
+
+4. Mention any paid access or account requirements. Remove referral codes and tracking parameters.
+5. Open the link and preview the Markdown before submitting.
