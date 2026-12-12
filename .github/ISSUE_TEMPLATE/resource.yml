@@ -1,6 +1,6 @@
 name: Suggest a resource
 description: Share a link for Awesome Astra.
-title: "[Resource] "
+title: "[Resource] Astra project suggestion"
 body:
   - type: input
     id: url
@@ -12,7 +12,7 @@ body:
   - type: textarea
     id: relevance
     attributes:
-      label: What can someone do or learn with GPT-6.3 Astra here?
-      description: Mention any access requirements and your connection to the resource.
+      label: Additional details (optional)
+      description: Share what makes it useful, any access requirements, or your connection to the resource.
     validations:
-      required: true
+      required: false
