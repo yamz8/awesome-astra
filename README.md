@@ -1,8 +1,10 @@
 # Awesome Astra [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A community-curated list of tools, prompts, projects, and research for OpenAI’s **GPT-6.3 Astra**. Some posts on X may require sign-in.
+A curated collection of things people build with **GPT-6.3 Astra**.
 
-[Suggest a resource](https://github.com/yamz8/awesome-astra/issues/new?template=resource.yml) · [Contribute a link](CONTRIBUTING.md)
+Explore games, films, tools, and experiments from the community, along with prompts and guides for your own projects.
+
+✨ Built something with Astra? [Share it here](https://github.com/yamz8/awesome-astra/issues/new?template=resource.yml) · [Contribute a link](CONTRIBUTING.md)
 
 | Preview | Project |
 | --- | --- |
@@ -39,3 +41,5 @@ A community-curated list of tools, prompts, projects, and research for OpenAI’
 ---
 
 Thanks to [Flowith’s Astra collection](https://github.com/flowith-ai/awesome-gpt-6.3-astra) for helping us discover these projects.
+
+Some posts on X may require sign-in.

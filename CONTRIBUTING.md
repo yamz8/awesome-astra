@@ -20,3 +20,7 @@ Choose a resource that explicitly supports, uses, or evaluates GPT-6.3 Astra. Li
 
 4. Mention any paid access or account requirements. Remove referral codes and tracking parameters.
 5. Open the link and preview the Markdown before submitting.
+
+## Reuse
+
+By submitting original text for the list, you agree to make it available under [CC0 1.0](LICENSE). Only submit previews you have permission to share. See [what CC0 covers](NOTICE.md) for details about third-party material.
