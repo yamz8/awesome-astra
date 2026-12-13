@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="224" viewBox="0 0 400 224" role="img">
+<title>Open Water: a humpback silhouette above a deep-blue ocean</title>
+<defs>
+<linearGradient id="sky" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#112f51"/><stop offset="1" stop-color="#f0a36c"/></linearGradient>
+<linearGradient id="sea" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#247f8f"/><stop offset="1" stop-color="#04162d"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#ffd5a0" stop-opacity=".55"/><stop offset="1" stop-color="#ffd5a0" stop-opacity="0"/></radialGradient>
+</defs>
+<path fill="url(#sky)" d="M0 0h400v118H0z"/>
+<ellipse cx="305" cy="104" rx="112" ry="75" fill="url(#glow)"/>
+<circle cx="305" cy="93" r="19" fill="#ffcf94"/>
+<path fill="url(#sea)" d="M0 112q40-9 80 0t80 0t80 0t80 0t80 0v112H0z"/>
+<path fill="#092a44" d="M0 137q49-13 103-4t102-1t102 2t93-5v15q-54 13-103 4t-101 3t-104 1t-92 5z" opacity=".6"/>
+<path fill="#072238" d="M154 119c12-5 20-18 27-34 10-22 35-37 54-37 14 0 25 7 26 14 1 9-12 15-29 16l-10 2c-3 9-8 19-19 24l-11 3 9-16c-11 11-21 22-39 27l-8 1z"/>
+<path fill="none" stroke="#d4eef0" stroke-width="1.1" stroke-linecap="round" opacity=".7" d="M130 121q11-8 22-3m18 3q10-10 22-6m-43-7 5-7m26 10 3-5m20 13 6-3m78 12h33m-45 6h20"/>
+<text x="24" y="176" fill="#f3faf9" font-family="sans-serif" font-weight="700" font-size="29" letter-spacing="3">OPEN WATER</text>
+<text x="26" y="198" fill="#a9d5d9" font-family="sans-serif" font-weight="600" font-size="10" letter-spacing="2">A REAL-TIME WEBGPU FILM</text>
+</svg>
