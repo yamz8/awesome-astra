@@ -26,6 +26,7 @@ Explore games, films, tools, and experiments from the community, along with prom
 - [Clocktower](https://github.com/dwarkeshsp/clocktower) - See how Astra fares on both sides of a social deduction game, finding a bluff or keeping one going.
 - [Debugging a 400 ms glitch](https://flaviocopes.com/gpt-6-3-astra/) - Flavio Copes tests whether Astra can spot a UI bug when the key clue is the timing of a sound.
 - [Nagi Bench](https://github.com/nagi-studio/nagi-bench) - Judge two working demos from the same prompt before looking up which model made each one.
+- [Open Water](https://github.com/ivanfioravanti/open-water-webgpu) - Watch Ivan Fioravanti’s 101-second real-time WebGPU ocean film and [compare Astra 6.3 Ultra with Fable 5.2](https://x.com/ivanfioravanti/status/2132211056885788833). Offline playback requires a WebGPU-capable browser.
 - [Pelecanus](https://github.com/niaonao/pelecanus) - Compare Astra’s Max and Ultra attempts at animating a pelican riding a bicycle in Three.js.
 - [Short story benchmark](https://github.com/lechmazur/writing) - Read stories written to the same brief and see how model judges rate them when the reading order flips.
 - [Word grouping benchmark](https://github.com/lechmazur/nyt-connections) - Compare Astra’s results on the latest 100 NYT Connections puzzles with its performance across the full archive.
