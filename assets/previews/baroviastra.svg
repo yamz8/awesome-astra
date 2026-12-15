@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="224" viewBox="0 0 400 224">
+<title>Illustration of a castle above a misty valley</title>
+<defs>
+  <linearGradient id="sky" x2="0%" y2="100%" gradientUnits="objectBoundingBox"><stop stop-color="#10152d"/><stop offset=".72" stop-color="#635475"/><stop offset="1" stop-color="#bc8d91"/></linearGradient>
+  <linearGradient id="fog"><stop stop-color="#c8c7df" stop-opacity="0"/><stop offset=".46" stop-color="#c8c7df" stop-opacity=".35"/><stop offset="1" stop-color="#c8c7df" stop-opacity="0"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#f8c68d" stop-opacity=".46"/><stop offset="1" stop-color="#f8c68d" stop-opacity="0"/></radialGradient>
+  <path id="pine" d="M0 0l-5 11h3l-6 10h5l-7 11h9v6h2v-6h9L3 21h5L2 11h3z"/>
+</defs>
+<path fill="url(#sky)" d="M0 0h400v224H0z"/>
+<circle cx="280" cy="58" r="54" fill="url(#halo)"/><circle cx="280" cy="58" r="19" fill="#efc69e"/>
+<g fill="#b8b0cb" opacity=".72"><circle cx="106" cy="37" r="1"/><circle cx="169" cy="53" r="1"/><circle cx="219" cy="27" r="1.1"/><circle cx="329" cy="37" r="1"/><circle cx="367" cy="20" r=".8"/><circle cx="62" cy="22" r=".8"/></g>
+<path fill="#58516f" d="M0 127 53 93l31 17 45-45 62 62 36-21 23 16 47-49 33 20 18-10 52 37v104H0z"/>
+<path fill="#3e405f" d="m0 118 50-41 25 19 37 63 42-23 26 12 24 4 51 21 64-35 38-4 43-27v117H0z"/>
+<path fill="#81829d" opacity=".45" d="M0 181q73-35 147-19t156-8q58-16 97 1v19q-53-11-105 9t-142-2-153 15z"/>
+<path fill="#252b46" d="m155 224 23-20 46-15 20-18 28-9 26-20 42-7 24 15 36 4v70z"/>
+<path fill="#171b32" d="M297 145v-37h-3l12-20 11 20h-3v7h9v-16h-3l11-19 10 19h-3v15h6v-6h6v6h5v-6h6v46l-31-4z"/>
+<path stroke="#eba56e" stroke-width="2" stroke-linecap="round" d="M306 116v4m25-16v5m20 15v4"/>
+<path fill="url(#fog)" d="M0 128q60 5 133-3t127 1q-56 1-99 7T0 134zM123 180q68-16 124-6t145-4q-72 17-151 11t-118 5z"/>
+<path fill="#131a2c" d="m0 183 22-5 21 7 21 1 20 12 33 7 39 19H0z"/>
+<g fill="#131a2c"><use href="#pine" x="16" y="151"/><use href="#pine" x="42" y="162"/><use href="#pine" x="62" y="172"/><use href="#pine" x="82" y="183"/></g>
+<path fill="#8291ac" opacity=".65" d="M247 181q-14 5-51 8-46 4-25 12t-11 23h-32q44-14 34-20-29-12 22-16z"/>
+</svg>
